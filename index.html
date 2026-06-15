@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Prakash Kumar — Frontend Developer specializing in React.js, building scalable, responsive web applications." />
+    <title>Prakash Kumar — Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Cursor glow -->
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Background grid -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb--1" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb--2" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav__brand">
+        <span class="nav__brand-mark">PK</span>
+        <span class="nav__brand-text">Prakash<span class="accent">.</span></span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+        </button>
+        <button class="nav__hamburger" id="navHamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="hero__content">
+          <p class="hero__greeting reveal">
+            <span class="hero__dot"></span> Available for new opportunities
+          </p>
+          <h1 class="hero__title reveal">
+            Hi, I'm <span class="gradient-text">Prakash Kumar</span>.
+            <br />I build for the web.
+          </h1>
+          <p class="hero__subtitle reveal">
+            <span class="typewriter" id="typewriter"></span><span class="caret">|</span>
+          </p>
+          <p class="hero__bio reveal">
+            Junior Software Engineer at Guava Trees Softech, crafting scalable React applications with a focus on responsive UI, clean architecture, and real-world impact. Based in Bhopal, India.
+          </p>
+          <div class="hero__cta reveal">
+            <a href="#projects" class="btn btn--primary">
+              View my work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+          <div class="hero__socials reveal">
+            <a href="mailto:kumarprakashhbr@gmail.com" class="social" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><path d="M22 6l-10 7L2 6" /></svg>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener" class="social" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.92 0-1.31.47-2.38 1.24-3.22-.13-.31-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.86.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.61-5.49 5.91.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.21.7.83.58A12 12 0 0 0 12 .5z" /></svg>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.26 2.37 4.26 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z" /></svg>
+            </a>
+            <a href="tel:+919798963668" class="social" aria-label="Phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72a2 2 0 0 1 1.72 2z" /></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="terminal">
+            <div class="terminal__bar">
+              <span class="terminal__dot terminal__dot--red"></span>
+              <span class="terminal__dot terminal__dot--yellow"></span>
+              <span class="terminal__dot terminal__dot--green"></span>
+              <span class="terminal__title">prakash@portfolio ~ </span>
+            </div>
+            <pre class="terminal__body"><code><span class="t-keyword">const</span> <span class="t-var">developer</span> = {
+  <span class="t-key">name</span>: <span class="t-string">'Prakash Kumar'</span>,
+  <span class="t-key">role</span>: <span class="t-string">'Junior Software Engineer'</span>,
+  <span class="t-key">company</span>: <span class="t-string">'Guava Trees Softech'</span>,
+  <span class="t-key">stack</span>: [<span class="t-string">'React.js'</span>, <span class="t-string">'JavaScript'</span>, <span class="t-string">'Tailwind'</span>],
+  <span class="t-key">focus</span>: <span class="t-string">'scalable, responsive UI'</span>,
+  <span class="t-key">learning</span>: <span class="t-keyword">true</span>,
+  <span class="t-key">codeChef</span>: <span class="t-string">'300+ problems · Silver'</span>,
+};</code></pre>
+          </div>
+        </div>
+        <a href="#about" class="hero__scroll" aria-label="Scroll to about">
+          <span class="hero__scroll-line"></span>
+          <span class="hero__scroll-text">scroll</span>
+        </a>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="section__head reveal">
+          <span class="section__num">01</span>
+          <h2 class="section__title">About <span class="gradient-text">me</span></h2>
+        </div>
+        <div class="about">
+          <div class="about__copy reveal">
+            <p>
+              I'm a motivated software developer with hands-on experience building scalable web applications using <strong>React.js</strong>, <strong>JavaScript</strong>, and modern front-end technologies. I love turning complex requirements into clean, intuitive interfaces.
+            </p>
+            <p>
+              At <strong>Guava Trees Softech</strong>, I work on real-world client projects, collaborating with senior developers, integrating REST APIs, and shipping features that make day-to-day work easier for users.
+            </p>
+            <p>
+              Outside work, I sharpen my fundamentals on CodeChef — <strong>300+ problems solved</strong> and a Silver Badge to show for it.
+            </p>
+          </div>
+          <div class="about__stats">
+            <div class="stat reveal">
+              <span class="stat__num" data-count="1" data-suffix="+">0</span>
+              <span class="stat__label">Year of professional experience</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num" data-count="4">0</span>
+              <span class="stat__label">Real-world projects shipped</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num" data-count="300" data-suffix="+">0</span>
+              <span class="stat__label">DSA problems on CodeChef</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num" data-count="8.2" data-decimals="1">0</span>
+              <span class="stat__label">B.Tech CGPA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" id="skills">
+        <div class="section__head reveal">
+          <span class="section__num">02</span>
+          <h2 class="section__title">Skills &amp; <span class="gradient-text">tools</span></h2>
+        </div>
+        <div class="skills" id="skillsGrid">
+          <article class="skill-card reveal" data-category="languages">
+            <div class="skill-card__icon">{ }</div>
+            <h3 class="skill-card__title">Languages</h3>
+            <ul class="skill-card__list">
+              <li><span>JavaScript (ES6+)</span><span class="bar"><span style="--p: 90%"></span></span></li>
+              <li><span>Java (Core)</span><span class="bar"><span style="--p: 75%"></span></span></li>
+              <li><span>HTML &amp; CSS</span><span class="bar"><span style="--p: 92%"></span></span></li>
+            </ul>
+          </article>
+          <article class="skill-card reveal" data-category="frameworks">
+            <div class="skill-card__icon">⚛</div>
+            <h3 class="skill-card__title">Frameworks &amp; Libraries</h3>
+            <ul class="skill-card__list">
+              <li><span>React.js</span><span class="bar"><span style="--p: 88%"></span></span></li>
+              <li><span>Tailwind CSS</span><span class="bar"><span style="--p: 90%"></span></span></li>
+              <li><span>PrimeReact</span><span class="bar"><span style="--p: 80%"></span></span></li>
+              <li><span>Bootstrap</span><span class="bar"><span style="--p: 78%"></span></span></li>
+            </ul>
+          </article>
+          <article class="skill-card reveal" data-category="tech">
+            <div class="skill-card__icon">⚡</div>
+            <h3 class="skill-card__title">Technologies</h3>
+            <ul class="skill-card__list">
+              <li><span>RESTful APIs</span><span class="bar"><span style="--p: 85%"></span></span></li>
+              <li><span>Responsive Design</span><span class="bar"><span style="--p: 90%"></span></span></li>
+              <li><span>Object-Oriented Programming</span><span class="bar"><span style="--p: 80%"></span></span></li>
+              <li><span>Agile / Git workflow</span><span class="bar"><span style="--p: 82%"></span></span></li>
+            </ul>
+          </article>
+          <article class="skill-card reveal" data-category="tools">
+            <div class="skill-card__icon">⚙</div>
+            <h3 class="skill-card__title">Tools &amp; IDEs</h3>
+            <div class="chips">
+              <span class="chip">VS Code</span>
+              <span class="chip">WebStorm</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Postman</span>
+              <span class="chip">Swagger</span>
+              <span class="chip">Sourcetree</span>
+              <span class="chip">Figma</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section" id="experience">
+        <div class="section__head reveal">
+          <span class="section__num">03</span>
+          <h2 class="section__title">Where I've <span class="gradient-text">worked</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <div class="timeline__head">
+                <h3 class="timeline__role">Junior Software Engineer</h3>
+                <span class="timeline__date">March 2025 — Present</span>
+              </div>
+              <a href="#" class="timeline__company">Guava Trees Softech Pvt. Ltd. <span class="timeline__loc">· Bhopal, MP</span></a>
+              <ul class="timeline__list">
+                <li>Build React.js web applications, contributing to scalable and responsive front-end development.</li>
+                <li>Collaborate with senior developers and clients on live projects, sharpening teamwork and delivery skills.</li>
+                <li>Apply modern UI/UX practices and optimize components for performance and reusability.</li>
+                <li>Hands-on with agile methodology, version control (Git/GitHub), and client-driven development.</li>
+              </ul>
+              <div class="timeline__tags">
+                <span class="tag">React.js</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Tailwind</span>
+                <span class="tag">PrimeReact</span>
+                <span class="tag">Agile</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects">
+        <div class="section__head reveal">
+          <span class="section__num">04</span>
+          <h2 class="section__title">Selected <span class="gradient-text">projects</span></h2>
+        </div>
+
+        <div class="filters reveal" id="projectFilters">
+          <button class="filter filter--active" data-filter="all">All</button>
+          <button class="filter" data-filter="react">React</button>
+          <button class="filter" data-filter="javascript">JavaScript</button>
+          <button class="filter" data-filter="java">Java</button>
+        </div>
+
+        <div class="projects" id="projectsGrid">
+          <!-- Featured: Pigeon Mailer -->
+          <article class="project project--featured reveal" data-tags="react javascript">
+            <div class="project__badge">Featured</div>
+            <div class="project__visual">
+              <div class="mock-app">
+                <div class="mock-app__sidebar">
+                  <span class="mock-app__logo">🕊</span>
+                  <span class="mock-app__nav-item is-active"></span>
+                  <span class="mock-app__nav-item"></span>
+                  <span class="mock-app__nav-item"></span>
+                  <span class="mock-app__nav-item"></span>
+                  <span class="mock-app__nav-item"></span>
+                </div>
+                <div class="mock-app__main">
+                  <div class="mock-app__header">
+                    <span class="mock-app__title">Notifications</span>
+                    <span class="mock-app__btn">+ New</span>
+                  </div>
+                  <div class="mock-app__row"><span></span><span></span><span class="status status--ok"></span></div>
+                  <div class="mock-app__row"><span></span><span></span><span class="status status--warn"></span></div>
+                  <div class="mock-app__row"><span></span><span></span><span class="status status--ok"></span></div>
+                  <div class="mock-app__row"><span></span><span></span><span class="status status--ok"></span></div>
+                  <div class="mock-app__chart">
+                    <span style="--h: 40%"></span>
+                    <span style="--h: 70%"></span>
+                    <span style="--h: 55%"></span>
+                    <span style="--h: 85%"></span>
+                    <span style="--h: 60%"></span>
+                    <span style="--h: 90%"></span>
+                    <span style="--h: 75%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <p class="project__company">Guava Trees Softech Pvt. Ltd.</p>
+              <h3 class="project__title">Pigeon Mailer</h3>
+              <p class="project__copy">
+                A multi-tenant notification platform that delivers real-time, role-based alerts to users. I contribute to the React SPA — building reusable UI primitives, integrating REST APIs, wiring Redux state, and shipping features like the template editor, provider switcher, analytics dashboards, and i18n support.
+              </p>
+              <ul class="project__highlights">
+                <li>Multi-provider email delivery with rate-limiting per channel</li>
+                <li>Drag-and-drop template editor with live preview &amp; Monaco code view</li>
+                <li>Recharts-powered analytics &amp; activity dashboards</li>
+                <li>i18n (EN/HI) with i18next and language detection</li>
+              </ul>
+              <div class="project__stack">
+                <span class="tag">React 19</span>
+                <span class="tag">Redux Toolkit</span>
+                <span class="tag">Tailwind</span>
+                <span class="tag">PrimeReact</span>
+                <span class="tag">Framer Motion</span>
+                <span class="tag">Recharts</span>
+                <span class="tag">i18next</span>
+                <span class="tag">Monaco Editor</span>
+                <span class="tag">Vite</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="react javascript">
+            <div class="project__visual project__visual--ochi">
+              <div class="ochi-mock">
+                <span class="ochi-mock__title">ochi.</span>
+                <span class="ochi-mock__bar"></span>
+                <span class="ochi-mock__bar ochi-mock__bar--short"></span>
+                <span class="ochi-mock__circle"></span>
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Ochi Website</h3>
+              <p class="project__copy">An animated React SPA inspired by the agency website ochi.design — interactive UI components, smooth section transitions, and engaging scroll-driven user flows.</p>
+              <div class="project__stack">
+                <span class="tag">React.js</span>
+                <span class="tag">SPA</span>
+                <span class="tag">Animations</span>
+                <span class="tag">Tailwind</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="javascript">
+            <div class="project__visual project__visual--bubble">
+              <span class="bubble" style="--x: 20%; --y: 30%; --d: 0s"></span>
+              <span class="bubble" style="--x: 60%; --y: 50%; --d: .4s"></span>
+              <span class="bubble" style="--x: 35%; --y: 70%; --d: .8s"></span>
+              <span class="bubble" style="--x: 75%; --y: 25%; --d: 1.2s"></span>
+              <span class="bubble" style="--x: 50%; --y: 40%; --d: 1.6s"></span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Bubble Game</h3>
+              <p class="project__copy">An interactive bubble-popping game built with vanilla HTML, CSS, and JavaScript — engaging UI, smooth animations, responsive gameplay across devices.</p>
+              <div class="project__stack">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="java">
+            <div class="project__visual project__visual--chat">
+              <div class="chat-mock">
+                <div class="chat-mock__bubble chat-mock__bubble--in">Hey, are you online?</div>
+                <div class="chat-mock__bubble chat-mock__bubble--out">Yes! Socket connected.</div>
+                <div class="chat-mock__bubble chat-mock__bubble--in">Let's test it.</div>
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Chatting Application</h3>
+              <p class="project__copy">A Java desktop chat app using Swing for the UI and Socket programming for real-time messaging — implements a client-server architecture for reliable cross-device communication.</p>
+              <div class="project__stack">
+                <span class="tag">Java</span>
+                <span class="tag">Swing</span>
+                <span class="tag">Sockets</span>
+                <span class="tag">OOP</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education + Accomplishments -->
+      <section class="section section--split" id="education">
+        <div class="split">
+          <div class="split__col reveal">
+            <div class="section__head section__head--sm">
+              <span class="section__num">05</span>
+              <h2 class="section__title">Education</h2>
+            </div>
+            <div class="edu">
+              <div class="edu__item">
+                <h4>B.Tech, Computer Science Engineering</h4>
+                <p class="edu__org">Technocrats Institute of Technology Excellence — Bhopal</p>
+                <p class="edu__meta">2024 · CGPA <strong>8.20</strong></p>
+              </div>
+              <div class="edu__item">
+                <h4>Class 12<sup>th</sup></h4>
+                <p class="edu__org">T.P.S College — Patna</p>
+                <p class="edu__meta">2020 · 70.4%</p>
+              </div>
+              <div class="edu__item">
+                <h4>Class 10<sup>th</sup></h4>
+                <p class="edu__org">Bal Kalyan Public School Pali — Darbhanga</p>
+                <p class="edu__meta">2018 · 60.8%</p>
+              </div>
+            </div>
+          </div>
+          <div class="split__col reveal">
+            <div class="section__head section__head--sm">
+              <span class="section__num">06</span>
+              <h2 class="section__title">Accomplishments</h2>
+            </div>
+            <div class="awards">
+              <div class="award">
+                <div class="award__icon">🏆</div>
+                <div>
+                  <h4>300+ DSA problems solved</h4>
+                  <p>Consistent practice on CodeChef across arrays, strings, recursion, DP, and graphs.</p>
+                </div>
+              </div>
+              <div class="award">
+                <div class="award__icon">🥈</div>
+                <div>
+                  <h4>CodeChef Silver Badge</h4>
+                  <p>Earned for sustained competitive-programming performance.</p>
+                </div>
+              </div>
+              <div class="award">
+                <div class="award__icon">🎯</div>
+                <div>
+                  <h4>Live client deployments</h4>
+                  <p>Shipped real-world features to production at Guava Trees within an agile team.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section--contact" id="contact">
+        <div class="contact reveal">
+          <span class="section__num">07</span>
+          <h2 class="contact__title">Let's build <span class="gradient-text">something</span>.</h2>
+          <p class="contact__copy">Open to frontend roles, freelance work, and interesting collaborations. The fastest way to reach me is email — I usually reply within a day.</p>
+          <a href="mailto:kumarprakashhbr@gmail.com" class="btn btn--primary btn--lg">
+            kumarprakashhbr@gmail.com
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
+          </a>
+          <div class="contact__alt">
+            <a href="tel:+919798963668">+91 97989 63668</a>
+            <span>·</span>
+            <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            <span>·</span>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Prakash Kumar — Built with HTML, CSS, JavaScript &amp; care.</p>
+      <button class="to-top" id="toTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+      </button>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
